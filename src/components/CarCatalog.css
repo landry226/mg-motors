@@ -1,0 +1,345 @@
+.catalog-container {
+  min-height: 100vh;
+  background: #f5f5f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.user-email {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #ddd;
+}
+
+.logout-btn {
+  background: #c8102e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.logout-btn:hover {
+  background: #a00824;
+  transform: translateY(-2px);
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #c8102e 0%, #800818 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero-section h2 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.hero-section p {
+  font-size: 18px;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.car-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.car-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(200, 16, 46, 0.2);
+}
+
+.car-emoji {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.car-card h3 {
+  margin: 0 0 10px;
+  color: #1a1a2e;
+  font-size: 22px;
+}
+
+.price {
+  color: #c8102e;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.desc-short {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 15px;
+  line-height: 1.4;
+}
+
+.details-btn {
+  background: #c8102e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.details-btn:hover {
+  background: #a00824;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  animation: slideUp 0.3s ease-out;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #e0e0e0;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  transition: all 0.3s;
+}
+
+.close-btn:hover {
+  background: #d0d0d0;
+}
+
+.modal-content {
+  text-align: center;
+}
+
+.modal-emoji {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.modal h2 {
+  color: #1a1a2e;
+  margin: 0 0 10px;
+  font-size: 32px;
+}
+
+.modal-price {
+  color: #c8102e;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 15px;
+}
+
+.modal-description {
+  color: #666;
+  font-size: 16px;
+  margin: 0 0 25px;
+  line-height: 1.6;
+}
+
+.modal h4 {
+  color: #1a1a2e;
+  margin: 20px 0 10px;
+  text-align: left;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin: 0 0 25px;
+}
+
+.features-list li {
+  background: #f5f5f5;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  color: #333;
+}
+
+.contact-section {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.contact-section h4 {
+  margin: 0 0 5px;
+  color: #c8102e;
+}
+
+.contact-section > p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.contact-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-btn {
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+  display: inline-block;
+}
+
+.whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.whatsapp:hover {
+  background: #1fb251;
+  transform: translateY(-2px);
+}
+
+.call {
+  background: #4CAF50;
+  color: white;
+}
+
+.call:hover {
+  background: #3f8c40;
+  transform: translateY(-2px);
+}
+
+.email {
+  background: #2196F3;
+  color: white;
+}
+
+.email:hover {
+  background: #0b7dda;
+  transform: translateY(-2px);
+}
+
+.footer {
+  background: #1a1a2e;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 40px;
+}
+
+.footer p {
+  margin: 8px 0;
+}
+
+.footer-contacts {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.footer-contacts a {
+  color: #c8102e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-contacts a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .header-left,
+  .logout-btn {
+    width: 100%;
+  }
+
+  .modal {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .contact-buttons {
+    display: flex;
+    flex-direction: column;
+  }
+}
